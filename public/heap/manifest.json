@@ -1,0 +1,52 @@
+{
+  "kinds": {
+    "almond": [
+      "/heap/almond-1.webp",
+      "/heap/almond-2.webp",
+      "/heap/almond-3.webp",
+      "/heap/almond-4.webp"
+    ],
+    "cashew": [
+      "/heap/cashew-1.webp",
+      "/heap/cashew-2.webp",
+      "/heap/cashew-3.webp",
+      "/heap/cashew-4.webp"
+    ],
+    "pistachio": [
+      "/heap/pistachio-1.webp",
+      "/heap/pistachio-2.webp",
+      "/heap/pistachio-3.webp",
+      "/heap/pistachio-4.webp"
+    ],
+    "walnut": [
+      "/heap/walnut-1.webp",
+      "/heap/walnut-2.webp",
+      "/heap/walnut-3.webp",
+      "/heap/walnut-4.webp"
+    ],
+    "raisin": [
+      "/heap/raisin-1.webp",
+      "/heap/raisin-2.webp",
+      "/heap/raisin-3.webp",
+      "/heap/raisin-4.webp"
+    ],
+    "date": [
+      "/heap/date-1.webp",
+      "/heap/date-2.webp",
+      "/heap/date-3.webp",
+      "/heap/date-4.webp"
+    ],
+    "apricot": [
+      "/heap/apricot-1.webp",
+      "/heap/apricot-2.webp",
+      "/heap/apricot-3.webp",
+      "/heap/apricot-4.webp"
+    ],
+    "fig": [
+      "/heap/fig-1.webp",
+      "/heap/fig-2.webp",
+      "/heap/fig-3.webp",
+      "/heap/fig-4.webp"
+    ]
+  }
+}

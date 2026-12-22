@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; }
+  body {
+    @apply bg-paper text-walnut font-sans antialiased;
+    font-size: 16px;
+    line-height: 26px;
+  }
+  h1, h2, h3, .font-display { font-family: theme('fontFamily.display'); }
+  :focus-visible { outline: 2px solid #B5562B; outline-offset: 2px; border-radius: 6px; }
+  ::selection { background: #E8A25C; color: #3B2A1E; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-content px-5 lg:px-8; }
+  .h-display { @apply font-display font-extrabold tracking-tight text-[40px] leading-[44px] lg:text-[64px] lg:leading-[68px]; }
+  .h1 { @apply font-display font-extrabold tracking-tight text-[32px] leading-[38px] lg:text-[44px] lg:leading-[52px]; }
+  .h2 { @apply font-display font-extrabold tracking-tight text-[24px] leading-[30px] lg:text-[32px] lg:leading-[40px]; }
+  .label { @apply text-[13px] leading-[18px] font-medium text-bark; }
+  .price { @apply font-semibold tabular-nums text-[18px] leading-6; }
+  .btn { @apply inline-flex items-center justify-center gap-2 h-12 px-6 rounded-card font-semibold transition-[background,transform,border-color] duration-150 ease-out active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none; }
+  .btn-primary { @apply btn bg-terracotta text-white hover:bg-terracotta-dark; }
+  .btn-secondary { @apply btn border border-walnut text-walnut hover:bg-oat; }
+  .btn-sm { @apply h-10 px-4 text-[15px]; }
+  .input { @apply h-12 w-full rounded-card border border-line bg-oat px-4 text-walnut placeholder:text-bark/70 outline-none focus:ring-2 focus:ring-terracotta focus:border-transparent transition; }
+  .card { @apply rounded-card border border-line bg-paper; }
+  .urdu { @apply inline-block font-urdu text-bark text-[13px] leading-[28px]; direction: rtl; unicode-bidi: isolate; }
+  .section { @apply py-14 lg:py-20; }
+}
+
+/* Hand-drawn underline used under one word in a headline */
+.hand-underline { position: relative; white-space: nowrap; }
+.hand-underline svg { position: absolute; left: -4%; bottom: -0.18em; width: 108%; height: 0.42em; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+}
+
+/* heap pieces: short drop-in on first load, then quick lift/fade on hover */
+.heap-piece { transition: transform 180ms ease-out, opacity 180ms ease-out; }
+.heap-drop { animation: heap-drop 380ms cubic-bezier(0.3, 0.7, 0.35, 1.12) both; }
+@keyframes heap-drop { from { transform: translateY(-160%); opacity: 0; } 60% { opacity: 1; } }
